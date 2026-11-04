@@ -1,6 +1,6 @@
 # Contexto del proyecto
 
-Última actualización: 2026-10-22
+Última actualización: 2026-11-04
 
 ## Objetivo actual
 
@@ -8,9 +8,11 @@ Salir del ciclo de rechazos de AdSense por “contenido de poco valor” mediant
 
 ## Estado actual
 
-El código fuente está disponible en este workspace y el remoto es `https://github.com/ssebastiian/myhome.git`. El 2026-10-20 el usuario informó un nuevo rechazo de AdSense con el mismo motivo, “contenido de poco valor”. La exportación de Cobertura descargada ese día contiene datos hasta el 2026-10-11: registra 13 URLs indexadas y 25 sin indexar, pero las capturas detalladas confirman que ninguna de las seis guías activas aparece en las exclusiones relevantes. La exportación general de Rendimiento del 2026-10-20 cubre exactamente los 28 días posteriores al despliegue, del 2026-09-21 al 2026-10-18: 8 clics, 804 impresiones, CTR de 1,0 % y posición media ponderada aproximada de 7,97. Frente a los 28 días anteriores disponibles, con 3 clics, 577 impresiones, CTR de 0,52 % y posición 26,34, mejoraron los clics (+167 %), las impresiones (+39 %) y el CTR (+91 %). La señal sigue siendo pequeña y está concentrada: la guía de verificación aporta 6 clics y 595 impresiones; costos aporta 1 clic y 64 impresiones; la portada, 1 clic y 20 impresiones. La guía de datos tiene 85 impresiones y posición 7,04, pero ningún clic. Las exportaciones con sufijos `(1)` y `(2)` no contienen el detalle de esa guía: ambas se generaron con un filtro de Consulta incorrecto y devuelven ceros. La base técnica y editorial contiene seis guías extensas, ocho descargas, tres herramientas locales, navegación clara, autor, política editorial, sitemap y páginas legales. Para reforzar evidencia propia se publicaron pruebas reproducibles de la rúbrica, la calculadora de costos y el orientador: 10 comprobaciones automatizadas cubren 15 escenarios y todas pasan. El 2026-10-22 también quedó preparada localmente una prueba editorial real de VÉRIFICA con 39 comprobaciones sobre primeras respuestas de Gemini, Claude y ChatGPT. La mejora aún no está desplegada. No existe un bloqueo técnico local confirmado y no debe solicitarse otra revisión de AdSense antes de publicar y medir esta mejora material.
+El código fuente está disponible en este workspace y el remoto es `https://github.com/ssebastiian/myhome.git`. El 2026-10-20 el usuario informó un nuevo rechazo de AdSense con el mismo motivo, “contenido de poco valor”. La exportación de Cobertura descargada ese día contiene datos hasta el 2026-10-11: registra 13 URLs indexadas y 25 sin indexar, pero las capturas detalladas confirman que ninguna de las seis guías activas aparece en las exclusiones relevantes. La exportación general de Rendimiento del 2026-10-20 cubre exactamente los 28 días posteriores al despliegue, del 2026-09-21 al 2026-10-18: 8 clics, 804 impresiones, CTR de 1,0 % y posición media ponderada aproximada de 7,97. Frente a los 28 días anteriores disponibles, con 3 clics, 577 impresiones, CTR de 0,52 % y posición 26,34, mejoraron los clics (+167 %), las impresiones (+39 %) y el CTR (+91 %). La señal sigue siendo pequeña y está concentrada: la guía de verificación aporta 6 clics y 595 impresiones; costos aporta 1 clic y 64 impresiones; la portada, 1 clic y 20 impresiones. La guía de datos tiene 85 impresiones y posición 7,04, pero ningún clic. Las exportaciones con sufijos `(1)` y `(2)` no contienen el detalle de esa guía: ambas se generaron con un filtro de Consulta incorrecto y devuelven ceros. La base técnica y editorial contiene seis guías extensas, ocho descargas, tres herramientas locales, navegación clara, autor, política editorial, sitemap y páginas legales. Para reforzar evidencia propia se publicaron pruebas reproducibles de la rúbrica, la calculadora de costos y el orientador: 10 comprobaciones automatizadas cubren 15 escenarios y todas pasan. La prueba editorial real de VÉRIFICA con 39 comprobaciones sobre primeras respuestas de Gemini, Claude y ChatGPT quedó incluida en `main` y `origin/main` mediante el commit `e72d780`. El usuario informó que ya desplegó la mejora y solicitó la indexación de la guía el 2026-10-22. La lectura web disponible todavía devolvió una copia anterior de la página y no se autorizó la comprobación directa por `curl`, por lo que la presencia pública de la sección y el CSV sigue pendiente de confirmación. No existe un bloqueo técnico local confirmado y no debe solicitarse otra revisión de AdSense hasta medir esta mejora material.
 
 La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Contenido de poco valor” y no identifica una URL ni una infracción técnica concreta. La auditoría editorial del repositorio confirma que la principal brecha ya no es extensión, navegación o indexación: varias guías explican métodos con ejemplos ficticios y pruebas de la lógica local, pero todavía no demuestran suficiente experiencia de primera mano con salidas reales y resultados observados. La guía VÉRIFICA, que concentra 6 de los 8 clics, es la candidata prioritaria para una prueba real reproducible.
+
+El 2026-11-04 el usuario pidió corregir lo que quedara antes de enviar una nueva revisión. La auditoría local detectó una inconsistencia real: la biblioteca aún indicaba 7 recursos en dos textos aunque ya existen 8. Se corrigió el inventario y se añadió una matriz pública que explica, para cada guía, qué evidencia fue ejecutada y qué parte sigue siendo una plantilla, un cálculo derivado o una tarea del lector. También se añadieron pruebas de regresión sobre inventario, señales editoriales y alcance del cargador de AdSense. No se detectó una infracción técnica local pendiente. La comprobación directa de producción fue rechazada por el usuario y el navegador integrado no estuvo disponible; por ello no debe marcarse aún la confirmación de AdSense hasta desplegar estos cambios y verificarlos públicamente. Tampoco se facilitó una captura nueva de Inspección de URLs ni rendimiento posterior al nuevo rastreo; no existe garantía de aprobación.
 
 ## Trabajo completado
 
@@ -63,6 +65,12 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - Se recibió la tercera respuesta, atribuida a ChatGPT, y se cerró el conjunto de 39 comprobaciones: 13 criterios equivalentes por asistente. Los resultados locales son Gemini: 5 confirmadas, 7 corregidas y 1 no verificada; Claude: 11 confirmadas y 2 corregidas; ChatGPT: 13 confirmadas. Son resultados de una ejecución, no una clasificación general.
 - Se creó `downloads/resultados-prueba-verifica-asistentes-2026-10-22.csv` y se actualizó la guía VÉRIFICA con protocolo, resultados, hallazgos, limitaciones, fuentes oficiales y enlace a la descarga.
 - Se actualizaron portada, biblioteca, Recursos, perfil editorial y sitemap para reflejar la prueba real y el inventario de ocho descargas.
+- El usuario informó que desplegó la prueba real y solicitó una única indexación de la guía VÉRIFICA el 2026-10-22; el repositorio local y `origin/main` apuntan al commit `e72d780`.
+- El 2026-11-04 se revisó de nuevo el momento de reenvío: todavía no han transcurrido 14 días desde la solicitud de indexación y falta conocer la fecha real del nuevo rastreo en Search Console.
+- Se corrigieron en `pages/articles.html` los dos conteos obsoletos de 7 recursos a 8.
+- Se añadió a la biblioteca una matriz de evidencia y límites para las seis guías, diferenciando pruebas ejecutadas, cálculos derivados, plantillas y comprobaciones pendientes del lector.
+- Se añadieron tres pruebas estructurales: inventario de 6 guías y 8 descargas, presencia de autoría/fechas/fuentes/límites en cada guía y cargador de AdSense limitado a las seis guías.
+- Se actualizó `sitemap.xml` con la fecha real de modificación de la biblioteca y se añadió tratamiento responsive y foco visible a la tabla nueva.
 
 ## Decisiones y restricciones
 
@@ -97,6 +105,9 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - Tratar la falta de evidencia editorial de primera mano como hipótesis principal, no como diagnóstico revelado por Google: el aviso no informa qué URL o señal produjo el rechazo.
 - Fijar el prompt y el método antes de ejecutar la prueba de VÉRIFICA. Usar una sola ejecución por asistente, conservar también los aciertos y declarar que la muestra no permite decidir cuál producto es mejor.
 - No inferir modelos, planes o modos de búsqueda que no quedaron registrados. Publicar esos campos como “no confirmado” y separar esa limitación de la verificación factual.
+- La indexación de la versión nueva no es una garantía ni un requisito oficial suficiente para AdSense. Como regla operativa interna después de los rechazos repetidos, esperar al menos 14 días desde el nuevo rastreo de VÉRIFICA y revisar su rendimiento antes de decidir otro envío; este plazo no es una exigencia publicada por Google.
+- No marcar en AdSense “Confirmo que he resuelto los problemas” hasta verificar la versión pública y revisar la fecha de rastreo y el rendimiento posterior. El paso de los días por sí solo no demuestra que Google haya evaluado la mejora.
+- No añadir texto de relleno ni inventar nuevas pruebas para aparentar volumen antes de la revisión. La mejora del 2026-11-04 hace visible y comprobable la evidencia que ya existe y corrige una inconsistencia factual.
 
 ## Archivos importantes
 
@@ -113,6 +124,7 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - `articles/como-evaluar-herramienta-ia-antes-de-pagar.html`: resultados verificables de la rúbrica ponderada.
 - `articles/calcular-costo-real-ia-en-un-equipo.html`: resultados verificables de cálculo y punto de equilibrio.
 - `pages/autor-sebastian-carrillo.html`: alcance y enlaces a pruebas publicadas sin atribuir credenciales no demostradas.
+- `pages/articles.html`: inventario consistente y matriz de evidencia/límites de las seis guías.
 - `styles.css`: ficha de evidencia y componentes del orientador.
 - `index.html`: conserva la verificación de AdSense, pero ya no carga el script publicitario.
 - `pages/privacy.html`: refleja el alcance real del cargador de AdSense y la fecha de revisión actual.
@@ -169,7 +181,7 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - Tidy no encontró errores en los cinco HTML modificados; solo advirtió sobre elementos vacíos del botón de navegación ya existente.
 - No se pudo hacer la revisión visual en navegador local porque el navegador integrado no estaba disponible y el sandbox impidió abrir el servidor HTTP local; la validación estructural y de enlaces sí terminó correctamente.
 - La comprobación local en navegador confirmó el caso de costo sin ahorro (`−1 min`, punto de equilibrio no alcanzable), el umbral de rúbrica (`80/100`) y la ruta del orientador para secretos (`Detener y escalar`).
-- `main` y `origin/main` apuntan al commit `ce034fb`, que contiene las pruebas y la evidencia nueva.
+- `main` y `origin/main` apuntan al commit `e72d780`, que contiene la prueba editorial real y la evidencia nueva; `ce034fb` corresponde a las pruebas automatizadas anteriores.
 - La versión pública de las tres guías contiene las secciones “Pruebas ejecutadas” y el sitemap público declara `lastmod` 2026-09-21.
 - La captura de Search Console aportada por el usuario cubre aproximadamente del 2026-06-20 al 2026-09-18 y muestra 4 clics, 801 impresiones, CTR de 0,5 % y posición media 27. La visibilidad creció al final del periodo, pero los datos terminan antes del despliegue de las mejoras.
 - El Excel descargado amplía la línea base hasta el 2026-09-19. Los últimos 28 días reúnen 577 impresiones y 3 clics frente a 168 impresiones y 0 clics en los 28 días anteriores; es crecimiento de visibilidad, todavía con una muestra pequeña de visitas.
@@ -194,6 +206,11 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - La primera mitad del nuevo periodo tuvo 3 clics y 460 impresiones; la segunda, 5 clics y 344 impresiones. El CTR mejoró de 0,65 % a 1,45 %, pero la visibilidad diaria todavía no muestra crecimiento sostenido dentro de las cuatro semanas.
 - En la exportación `(1)`, `Filtros!B4` contiene `+que-datos-puedes-compartir-con-una-ia. Abrir Consultas y exportar los`; `Gráfico!B2:C29` está en cero y las pestañas `Consultas`, `Páginas`, `Países` y `Dispositivos` solo contienen sus encabezados.
 - En la exportación `(2)`, `Filtros!A4` vuelve a indicar `Consulta`; `Filtros!B4` contiene `que-datos-puedes-compartir-con-una-ia. Abrir Consultas y exportar los`. `Gráfico!B2:C29` está en cero y las tablas de dimensiones siguen vacías.
+- El 2026-11-04 se confirmó por calendario que del 2026-10-22 al 2026-11-04 transcurrieron 13 días; el umbral interno de 14 días no puede haberse cumplido desde un rastreo posterior a la solicitud.
+- La verificación pública directa de la guía, el CSV, `ads.txt`, `robots.txt` y el sitemap no se ejecutó: el sandbox no resolvió el dominio y el usuario no autorizó la comprobación de red fuera del sandbox. Esto es una limitación de la revisión, no evidencia de un fallo del sitio.
+- Tras la corrección final del 2026-11-04, `node --test tests/main.test.js` completó 16/16 pruebas; `node --check main.js`, `xmllint --noout sitemap.xml` y `git diff --check` finalizaron sin errores.
+- Las pruebas nuevas confirman 6 guías, 8 descargas, señales editoriales mínimas en todas las guías y el cargador de AdSense presente únicamente en esas seis páginas.
+- La comprobación directa de producción mediante `curl` fue rechazada por el usuario y el navegador integrado informó que el host de acceso no estaba disponible; no se realizó una validación visual pública de los cambios de esta sesión.
 
 ## Pendientes o bloqueos
 
@@ -201,11 +218,13 @@ La captura revisada el 2026-10-22 vuelve a mostrar la categoría general “Cont
 - Observar impresiones, clics y uso real posteriores al 2026-09-21. La indexación ya confirmada de otras URLs no resuelve por sí sola el criterio de AdSense sobre valor único e interés de los usuarios.
 - Si se promociona el sitio fuera de Google, definir una analítica compatible con la privacidad para medir esas visitas, porque Search Console solo registra el rendimiento procedente de la Búsqueda de Google.
 - En Search Console, quitar el filtro de Consulta equivocado, añadir un filtro de Página por URL exacta para `https://topiapps.com/articles/que-datos-puedes-compartir-con-una-ia`, abrir Consultas y exportar ese detalle antes de modificar el título, descripción o contenido.
-- Revisar visualmente la tabla amplia de resultados en escritorio y móvil antes de desplegar. Los modelos, planes y modos de búsqueda de Claude y ChatGPT siguen sin confirmarse; no bloquean la publicación si se conserva esa limitación visible.
-- Desplegar la mejora local y solicitar indexación de la guía VÉRIFICA solo después de confirmar la versión pública.
+- Confirmar manualmente que la versión pública muestra `#prueba-real`, que el CSV se descarga y que la tabla amplia se lee correctamente en escritorio y móvil. La comprobación web automatizada obtuvo una copia anterior y la comprobación directa de red no fue autorizada.
+- Desplegar `pages/articles.html`, `styles.css`, `sitemap.xml` y las pruebas/documentación de la corrección del 2026-11-04; luego confirmar que producción muestra 8 recursos y la matriz nueva.
+- Esperar el nuevo rastreo de la guía VÉRIFICA en Search Console; no repetir la solicitud de indexación.
+- Obtener una captura nueva de Inspección de URLs para VÉRIFICA que muestre “Último rastreo” y, cuando se cumplan 14 días desde esa fecha, revisar el rendimiento de ese periodo antes de solicitar otra revisión de AdSense.
 
 Las métricas de audiencia, la ampliación del perfil del autor y las pruebas con productos externos quedan como mejoras futuras opcionales. Solo se incorporarán cuando existan datos o experiencia comprobables; no impiden publicar el trabajo actual.
 
 ## Próximo paso recomendado
 
-Revisar visualmente la guía y el CSV, desplegar los cambios y confirmar que la sección `#prueba-real` y la descarga responden públicamente. Después solicitar una sola indexación de la guía VÉRIFICA y esperar a que Search Console registre el nuevo rastreo antes de medir su efecto. Mantener pendiente la exportación de consultas de la guía de datos con filtro de Página exacta. No solicitar todavía otra revisión de AdSense.
+Desplegar primero la corrección local del 2026-11-04 y verificar en producción la biblioteca, la sección `#prueba-real` y ambos CSV de evidencia. Después inspeccionar la guía VÉRIFICA en Search Console y guardar la fecha de “Último rastreo”. Cuando exista una ventana posterior suficiente para evaluar la mejora —14 días como regla interna, no requisito de Google— revisar el rendimiento y decidir el envío. No repetir la solicitud de indexación.

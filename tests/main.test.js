@@ -184,3 +184,41 @@ test("cada HTML mantiene identificadores únicos", () => {
     assert.equal(new Set(ids).size, ids.length, `Identificadores duplicados en ${file}`);
   }
 });
+
+test("el inventario editorial coincide con seis guías y ocho descargas", () => {
+  const articleFiles = fs.readdirSync(path.join(root, "articles")).filter((file) => file.endsWith(".html"));
+  const downloadFiles = fs.readdirSync(path.join(root, "downloads")).filter((file) => !file.startsWith("."));
+  const library = fs.readFileSync(path.join(root, "pages/articles.html"), "utf8");
+  const resources = fs.readFileSync(path.join(root, "pages/resources.html"), "utf8");
+
+  assert.equal(articleFiles.length, 6);
+  assert.equal(downloadFiles.length, 8);
+  assert.match(library, /6 guías seleccionadas/);
+  assert.match(library, /8 recursos descargables/);
+  assert.match(resources, /8 descargas directas/);
+  assert.doesNotMatch(library, /siete (?:plantillas|recursos)/i);
+});
+
+test("cada guía muestra autoría, método, fuentes, límites y fechas", () => {
+  const articleFiles = fs.readdirSync(path.join(root, "articles")).filter((file) => file.endsWith(".html"));
+
+  for (const file of articleFiles) {
+    const html = fs.readFileSync(path.join(root, "articles", file), "utf8");
+    assert.match(html, /"datePublished":/i, `Falta datePublished en ${file}`);
+    assert.match(html, /"dateModified":/i, `Falta dateModified en ${file}`);
+    assert.match(html, /\/pages\/autor-sebastian-carrillo/, `Falta autor enlazado en ${file}`);
+    assert.match(html, /class="article-disclosure"/, `Falta transparencia o alcance en ${file}`);
+    assert.match(html, /class="source-box"/, `Faltan fuentes visibles en ${file}`);
+    assert.match(html, /class="author-box"/, `Falta bloque de autor en ${file}`);
+  }
+});
+
+test("el cargador de AdSense aparece solo en las seis guías editoriales", () => {
+  const filesWithLoader = htmlFiles.filter((file) => {
+    const html = fs.readFileSync(path.join(root, file), "utf8");
+    return html.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js");
+  });
+
+  assert.equal(filesWithLoader.length, 6);
+  assert.ok(filesWithLoader.every((file) => file.startsWith("articles/")), filesWithLoader.join(", "));
+});

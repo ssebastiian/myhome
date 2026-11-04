@@ -1,6 +1,6 @@
 # Preparación de TopiApps para una nueva revisión de AdSense
 
-Última actualización: 2026-10-20
+Última actualización: 2026-11-04
 
 No solicitar otra revisión hasta completar y desplegar mejoras materiales, comprobar que Google puede rastrearlas y revisar los puntos siguientes. AdSense no garantiza aprobación aunque todos estén completos.
 
@@ -41,7 +41,11 @@ El usuario confirmó el 2026-09-21 que la validación de Search Console ya fue c
 - [x] Añadir experiencia propia únicamente cuando exista evidencia real; no inventar pruebas, cifras, credenciales ni casos.
 - [x] Publicar nuevas guías solo si aportan una prueba, herramienta, conjunto de datos o procedimiento distinto.
 - [x] Preparar una prueba editorial real de VÉRIFICA con 39 comprobaciones, fuentes primarias, resultados y límites.
-- [ ] Revisar visualmente, desplegar y confirmar públicamente la sección de prueba real y su CSV descargable.
+- [x] Desplegar la prueba real de VÉRIFICA y solicitar una sola indexación de la guía en Search Console (informado por el usuario el 2026-10-22).
+- [x] Corregir el inventario de la biblioteca a 8 descargas y publicar localmente una matriz que distingue evidencia ejecutada, cálculos derivados y materiales por adaptar en las seis guías.
+- [x] Añadir pruebas automáticas para exigir autoría, fechas, fuentes y límites en cada guía, y para impedir que el cargador de AdSense aparezca fuera de las seis guías editoriales.
+- [ ] Desplegar los cambios locales del 2026-11-04 y confirmar que la matriz de evidencia se lee en móvil y escritorio.
+- [ ] Confirmar públicamente la sección de prueba real y su CSV, y revisar la tabla en móvil y escritorio.
 
 ## 5. Momento de solicitar revisión
 
@@ -61,6 +65,10 @@ Solicitar la revisión cuando:
 
 Las exclusiones quedaron identificadas el 2026-10-20. Las 4 URLs rastreadas sin indexar son una descarga CSV y tres artículos retirados; las 2 descubiertas sin indexar son la política editorial y los términos. Ninguna es una guía activa que se pretenda monetizar. La exportación de Rendimiento posterior al despliegue también quedó revisada: entre el 2026-09-21 y el 2026-10-18 hubo 8 clics y 804 impresiones. La mejora frente al periodo anterior es real, pero la demanda está concentrada en la guía de verificación y el rechazo del 2026-10-20 demuestra que todavía no bastó para la aprobación.
 
-La mejora material ya está preparada localmente dentro de la guía de verificación, que concentra la demanda: una prueba real de tres primeras respuestas, 39 comprobaciones y un CSV reproducible. Antes de otra solicitud, revisar, desplegar, confirmar el nuevo rastreo y medir su efecto. Para la guía de datos, que tiene 85 impresiones en posición 7,04 y ningún clic, exportar primero las consultas filtradas por esa URL antes de cambiar el título o el enfoque.
+La mejora material de la guía de verificación ya fue incorporada al repositorio y el usuario informó su despliegue y solicitud de indexación el 2026-10-22: una prueba real de tres primeras respuestas, 39 comprobaciones y un CSV reproducible. Antes de otra solicitud de AdSense, confirmar la publicación, esperar el nuevo rastreo y medir su efecto. Para la guía de datos, que tiene 85 impresiones en posición 7,04 y ningún clic, exportar primero las consultas filtradas por esa URL antes de cambiar el título o el enfoque.
+
+Como criterio operativo interno —no como requisito publicado por Google— revisar al menos 14 días de rendimiento posteriores al nuevo rastreo de VÉRIFICA antes de decidir el siguiente envío. La indexación por sí sola no demuestra interés de usuarios ni garantiza aprobación.
+
+La auditoría local del 2026-11-04 no encontró una infracción técnica pendiente ni una guía activa excluida del inventario editorial. Aun así, el sitio no está listo para marcar la confirmación en AdSense hasta desplegar esta última corrección y comprobar la versión pública; la revisión pública directa no fue autorizada en esta sesión. “Contenido de poco valor” es una categoría amplia y ningún cambio permite garantizar aprobación.
 
 Registrar en `PROJECT_CONTEXT.md` la fecha de la solicitud y el resultado recibido para no repetir cambios sin evidencia.

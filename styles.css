@@ -446,6 +446,21 @@ h3 {
   border-bottom: 0;
 }
 
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.table-scroll .review-table {
+  min-width: 720px;
+}
+
 .content-index {
   display: grid;
   gap: 0.7rem;
