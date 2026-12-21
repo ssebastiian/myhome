@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cómo cruzar pedidos y pagos en Excel | TopiApps</title>
+    <meta name="description" content="Compara dos CSV por referencia en Excel. Descarga una plantilla que detecta pedidos sin pago, cobros sin pedido, diferencias de monto y referencias repetidas." />
+    <meta property="og:title" content="Cómo cruzar pedidos y pagos en Excel" />
+    <meta property="og:description" content="Plantilla gratuita con dos CSV de ejemplo y un método para revisar las diferencias." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://topiapps.com/articles/cruzar-pedidos-y-pagos-en-excel" />
+    <link rel="canonical" href="https://topiapps.com/articles/cruzar-pedidos-y-pagos-en-excel" />
+    <link rel="icon" type="image/svg+xml" href="/assets/topiapps-icon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Cómo cruzar pedidos y pagos en Excel",
+        "description": "Plantilla gratuita y caso reproducible para comparar pedidos y pagos por referencia.",
+        "mainEntityOfPage": "https://topiapps.com/articles/cruzar-pedidos-y-pagos-en-excel",
+        "author": {
+          "@type": "Person",
+          "name": "Sebastián Carrillo",
+          "url": "https://topiapps.com/pages/autor-sebastian-carrillo"
+        },
+        "publisher": { "@type": "Organization", "name": "TopiApps" },
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "es"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/">TopiApps</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+        <nav class="site-nav" aria-label="Principal">
+          <a href="/">Inicio</a>
+          <a href="/pages/articles">Artículos</a>
+          <a href="/pages/resources">Recursos</a>
+          <a href="/pages/about">Nosotros</a>
+          <a href="/pages/contact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/pages/articles">Artículos</a><span>/</span><span>Pedidos y pagos</span></div>
+          <h1>Cómo cruzar pedidos y pagos en Excel</h1>
+          <p class="page-intro">Pega los pedidos de tu tienda y los pagos de tu pasarela en dos hojas. La plantilla compara las referencias y te señala qué cobros faltan, cuáles tienen otro importe y cuáles aparecen más de una vez.</p>
+          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>Publicado el 21 de diciembre de 2026</span></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#descargas">Obtener la plantilla</a>
+            <a class="button secondary" href="#resultado">Ver el resultado del ejemplo</a>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container page-layout">
+          <article class="copy-block">
+            <h2 id="descargas">Archivos para practicar</h2>
+            <p>El libro ya viene con cinco pedidos y seis movimientos de pago ficticios. Los CSV permiten repetir la importación desde cero. Puedes descargar cualquiera de los tres archivos sin registrarte.</p>
+            <div class="hero-actions">
+              <a class="button primary download-link" href="/downloads/conciliar-pedidos-y-pagos.xlsx" download>Descargar plantilla Excel</a>
+              <a href="/downloads/pedidos-ejemplo.csv" download>CSV de pedidos</a>
+              <a href="/downloads/pagos-ejemplo.csv" download>CSV de pagos</a>
+            </div>
+
+            <h2 id="cruce">1. Prepara y compara los dos listados</h2>
+            <ol>
+              <li>Exporta el mismo período en los dos sistemas. En pedidos usa el total que debía pagar el cliente. En pagos usa el importe cobrado antes de comisiones. Ambos archivos deben usar la misma moneda.</li>
+              <li>Busca una referencia compartida. Si la pasarela tiene su propio número de transacción, usa la columna que guarda el número de pedido de tu tienda. Conserva referencias como <code>001</code> en formato texto.</li>
+              <li>Abre la plantilla y comprueba el ejemplo antes de editar. Para usar tus datos, limpia <code>B8:C207</code> en <strong>Pedidos</strong> y <strong>Pagos</strong>. Pega solo los valores de referencia y monto desde la fila 8. Las demás columnas contienen fórmulas.</li>
+              <li>Revisa <strong>Estado</strong> en ambas hojas. <strong>Pedidos</strong> te ayuda a encontrar cobros faltantes. <strong>Pagos</strong> muestra movimientos que no tienen un pedido asociado en ese período.</li>
+            </ol>
+            <p>Si al abrir un CSV Excel coloca todo en una sola columna, impórtalo desde <strong>Datos → Desde texto o CSV</strong> y selecciona el delimitador del archivo. Comprueba en la vista previa que el monto se importe como número y la referencia como texto.</p>
+
+            <h2 id="resultado">2. Comprueba el resultado del ejemplo</h2>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Resultados de los pedidos y pagos de ejemplo">
+              <table class="review-table">
+                <thead><tr><th scope="col">Referencia</th><th scope="col">Pedido</th><th scope="col">Pago</th><th scope="col">Estado esperado</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">P-101</th><td>120,00</td><td>120,00</td><td>Coincide</td></tr>
+                  <tr><th scope="row">P-102</th><td>89,90</td><td>80,00</td><td>Monto distinto (−9,90 desde Pedidos)</td></tr>
+                  <tr><th scope="row">P-103</th><td>65,00</td><td>—</td><td>Sin pago asociado</td></tr>
+                  <tr><th scope="row">P-104</th><td>40,00</td><td>15,00 y 25,00</td><td>Referencia repetida</td></tr>
+                  <tr><th scope="row">P-105</th><td>0,00</td><td>0,00</td><td>Coincide con un importe de cero</td></tr>
+                  <tr><th scope="row">P-999</th><td>—</td><td>50,00</td><td>Sin pedido asociado (en Pagos)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para comprobar el recálculo, cambia el pago de P-102 de 80,00 a 89,90. El estado debe pasar a <strong>Coincide</strong>. Si después borras ese monto, el pedido debe quedar en <strong>Revisar monto vinculado</strong>. P-101 debe conservar su resultado.</p>
+
+            <h2>3. Decide qué revisar</h2>
+            <ul>
+              <li><strong>Sin pago asociado.</strong> Confirma que ambos archivos cubren el mismo período y revisa si la operación llegó en el siguiente corte.</li>
+              <li><strong>Monto distinto.</strong> Comprueba si comparaste el cobro bruto con un importe después de comisiones, un abono parcial u otra moneda.</li>
+              <li><strong>Referencia repetida.</strong> Abre los movimientos originales. En P-104, 15,00 más 25,00 suma 40,00. Aun así, debes confirmar si son dos abonos válidos antes de agruparlos.</li>
+              <li><strong>Sin pedido asociado.</strong> Busca esa referencia en cortes anteriores y verifica si la pasarela exportó el número de transacción en lugar del número de pedido.</li>
+              <li><strong>Revisar monto o referencia.</strong> Corrige el dato en la hoja de origen y vuelve a pegarlo. Usa importes numéricos no negativos, de hasta dos decimales, y referencias de hasta 80 caracteres.</li>
+            </ul>
+
+            <h2 id="alcance">Cuándo usar esta plantilla</h2>
+            <p class="article-disclosure">La plantilla compara hasta 200 filas por hoja, con una fila por referencia en cada listado. Conserva los ceros iniciales si la referencia se importa como texto e ignora las diferencias entre mayúsculas y minúsculas. Corrige espacios accidentales antes de pegar. <strong>Coincide</strong> indica que la referencia y el importe coinciden en ambos archivos. Para confirmar un depósito, contrasta el reporte con tu pasarela o extracto.</p>
+            <p>Si los archivos mezclan monedas, devoluciones o varios abonos por pedido, define primero qué movimiento corresponde a cada pedido. Guarda los CSV originales y trabaja sobre una copia. El cruce ocurre en la hoja descargada y TopiApps no recibe los archivos.</p>
+
+            <section class="source-box" aria-labelledby="fuentes-cruce">
+              <h2 id="fuentes-cruce">Fuentes y datos de prueba</h2>
+              <p>TopiApps creó los dos CSV ficticios y definió el resultado esperado fila por fila. Para configurar la importación, consulta la <a href="https://support.microsoft.com/es-es/excel/get-started/import-or-export-text-txt-or-csv-files">guía de Microsoft para importar CSV en Excel</a>.</p>
+            </section>
+            <section class="author-box" aria-labelledby="autor-cruce">
+              <div class="author-monogram" aria-hidden="true">SC</div>
+              <div><h2 id="autor-cruce">Sobre el autor</h2><p><a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a> edita TopiApps. Puedes <a href="/pages/contact">reportar un error</a> si el resultado de los CSV de ejemplo difiere del publicado.</p></div>
+            </section>
+          </article>
+
+          <aside class="sidebar-stack">
+            <section class="contact-card" id="cotizacion" aria-labelledby="titulo-cotizacion">
+              <h2 id="titulo-cotizacion">Adapta la plantilla a tu tienda</h2>
+              <p>Si tus archivos tienen otras columnas o necesitas revisar muchos pedidos, puedes pedir una cotización para adaptar la hoja a tus dos exportaciones.</p>
+              <p>Cuéntanos de dónde salen los archivos, cuántas filas tienen y qué necesitas detectar. Envía solo los nombres de las columnas o unas filas ficticias.</p>
+              <a class="button primary" href="mailto:contacto@topiapps.com?subject=Cotizaci%C3%B3n%20para%20cruzar%20pedidos%20y%20pagos%20en%20Excel&amp;body=Hola%2C%20quisiera%20una%20cotizaci%C3%B3n%20para%20adaptar%20la%20plantilla.%0A%0ASistema%20que%20exporta%20los%20pedidos%3A%0ASistema%20que%20exporta%20los%20pagos%3A%0AColumnas%20que%20sirven%20de%20referencia%3A%0AFilas%20aproximadas%20por%20per%C3%ADodo%3A%0AMoneda%3A%0AFrecuencia%20del%20cruce%3A%0AResultado%20que%20necesito%3A%0A">Pedir cotización por correo</a>
+              <p><small>Recibirás una propuesta de alcance y precio antes de contratar.</small></p>
+            </section>
+            <div class="contact-card">
+              <h2>Otros recursos</h2>
+              <p><a href="/articles/ia-para-excel-y-hojas-de-calculo">Comprueba una fórmula con casos de prueba</a></p>
+              <p><a href="/pages/resources">Ver todos los archivos editables</a></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/">TopiApps</a><p>Guías y plantillas para equipos pequeños.</p></div><div><h3>Secciones</h3><a href="/pages/articles">Artículos</a><a href="/pages/resources">Recursos</a><a href="/pages/contact">Contacto</a></div><div><h3>Legal</h3><a href="/pages/privacy">Privacidad</a><a href="/pages/terms">Términos</a><a href="/pages/editorial-policy">Política editorial</a></div></div></footer>
+    <script src="/main.js"></script>
+  </body>
+</html>

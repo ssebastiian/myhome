@@ -10,6 +10,14 @@ yarn-debug.log*
 yarn-error.log*
 
 # Documentación interna: nunca debe formar parte del sitio público.
+/AGENTS.md
+/PROJECT_CONTEXT.md
+/ADSENSE_REVIEW_CHECKLIST.md
+/skills-lock.json
+/.agents
+/.agents/**
+/tests
+/tests/**
 /README.md
 /REVISION_ADSENSE_2026.md
 /CONTENT_ADSENSE_TOPIAPPS.md

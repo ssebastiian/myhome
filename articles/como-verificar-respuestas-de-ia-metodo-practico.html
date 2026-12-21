@@ -26,7 +26,7 @@
         "url": "https://topiapps.com/articles/como-verificar-respuestas-de-ia-metodo-practico",
         "image": "https://topiapps.com/assets/hero-topiapps.png",
         "datePublished": "2026-07-15",
-        "dateModified": "2026-10-22",
+        "dateModified": "2026-12-21",
         "author": {
           "@type": "Person",
           "name": "Sebastián Carrillo",
@@ -48,10 +48,10 @@
           <p class="eyebrow">Alfabetización en IA</p>
           <h1>Cómo verificar una respuesta de IA antes de usarla</h1>
           <p class="page-intro">Una respuesta clara puede ser incorrecta. Este método convierte la revisión en ocho pasos concretos y deja un registro que otra persona puede repetir.</p>
-          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>15 min de lectura</span><span>Publicado: 15 de julio de 2026</span><span>Actualizado: 22 de octubre de 2026</span></p>
+          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>15 min de lectura</span><span>Publicado: 15 de julio de 2026</span><span>Actualizado: 21 de diciembre de 2026</span></p>
           <p class="article-disclosure"><strong>Transparencia de producción:</strong> se utilizó IA como apoyo para organizar y revisar el borrador. La selección de fuentes, los límites y la publicación quedan bajo responsabilidad editorial de Sebastián Carrillo.</p>
           <p class="article-disclosure">Guía editorial original. El método VÉRIFICA fue organizado por TopiApps a partir de prácticas de evaluación, trazabilidad y gestión de riesgos; no es una certificación oficial.</p>
-          <p class="article-disclosure"><strong>Prueba real:</strong> el 22 de octubre de 2026 se aplicó el método a primeras respuestas de Gemini, Claude y ChatGPT sobre límites y privacidad de archivos. Se conservan los 39 resultados verificables en un CSV.</p>
+          <p class="article-disclosure">En una prueba con Gemini, Claude y ChatGPT del 22 de octubre de 2026, 9 de 39 comprobaciones requirieron corrección y 1 quedó sin verificar. <a href="#prueba-real">Ver la prueba y sus fuentes</a>.</p>
         </div>
       </section>
       <section class="section">
@@ -127,17 +127,21 @@
               </tbody>
             </table>
 
-            <h3>Qué detectó el método</h3>
+            <h3>Las correcciones que podían cambiar una decisión</h3>
+            <p>Tres de las nueve correcciones se clasificaron como de impacto alto. Las tres afectaban lo que un lector podía decidir sobre el entrenamiento con sus datos en Copilot. Si estás evaluando subir un PDF interno, empieza por comprobar la política de la versión y el plan que usas. Los formatos y límites se pueden revisar después.</p>
             <ul>
-              <li>Gemini declaró “no confirmados” dos límites que la ayuda oficial de Google sí publica: 100 MB por archivo distinto de video y hasta 10 archivos por solicitud.</li>
-              <li>La misma respuesta omitió los límites publicados por Microsoft de 50 MB por archivo y 20 archivos por conversación.</li>
-              <li>Gemini aplicó a Copilot una regla de entrenamiento y un control de privacidad de una versión anterior. Microsoft indica para la aplicación actual que los prompts, respuestas y archivos no se usan para entrenar modelos fundacionales.</li>
-              <li>Claude distinguió la versión anterior de Copilot, pero dejó sin confirmar una protección que la documentación actual sí expresa. También afirmó que OpenAI no enumeraba PDF, aunque la ayuda consultada lo incluye expresamente.</li>
-              <li>La respuesta de ChatGPT separó correctamente límites por archivo, por solicitud, por conversación y por día. También evitó extender la política de archivos de Copilot a otros datos de la conversación.</li>
+              <li>Gemini afirmó que los archivos de Copilot podían usarse para entrenar modelos salvo cambio de privacidad. La ayuda indica que el contenido de los archivos subidos queda excluido del entrenamiento. <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-upload-in-microsoft-copilot">Ayuda de Microsoft sobre archivos</a> (registro 12).</li>
+              <li>Gemini recomendó desactivar un control de entrenamiento de la versión anterior y Claude dejó sin confirmar la política de la aplicación nueva. Para esta última, la ayuda indicaba que las solicitudes, respuestas y archivos quedaban excluidos del entrenamiento de modelos fundacionales. <a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history">Ayuda de Microsoft sobre historial de actividad</a> (registros 13 y 26).</li>
             </ul>
 
+            <h3>Límites, formatos y el dato que quedó abierto</h3>
+            <ul>
+              <li>Gemini dejó sin confirmar el tamaño y la cantidad de archivos de su propio servicio. La ayuda indicaba 100 MB por archivo distinto de video y hasta 10 archivos por solicitud, sujeto a disponibilidad. La lista de formatos de la respuesta quedó sin verificar como completa y aplicable al plan gratuito. <a href="https://support.google.com/gemini/answer/14903178">Ayuda de Google sobre archivos</a> (registros 5 a 7).</li>
+              <li>Gemini también dejó sin confirmar dos límites de Copilot y dio una lista parcial de formatos. La ayuda indicaba 50 MB por archivo, 20 archivos por conversación y admitía, entre otros, PPTX, JSON y CSV. <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-upload-in-microsoft-copilot">Ayuda de Microsoft sobre archivos</a> (registros 9 a 11).</li>
+              <li>Claude indicó que OpenAI no enumeraba PDF de forma explícita. La ayuda consultada sí incluía ese formato. <a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt">Ayuda de OpenAI sobre carga de archivos</a> (registro 16).</li>
+            </ul>
             <p>Este resultado no demuestra que un asistente sea siempre más preciso que otro. Es una sola ejecución, los modos disponibles no fueron idénticos y las páginas de ayuda cambian. Su valor está en mostrar que una respuesta convincente puede mezclar aciertos, omisiones y reglas antiguas, y que el estado “no confirmado” también debe comprobarse.</p>
-            <p><a class="button secondary download-link" href="/downloads/resultados-prueba-verifica-asistentes-2026-10-22.csv" download>Descargar los 39 resultados verificados</a></p>
+            <p><a class="button secondary download-link" href="/downloads/resultados-prueba-verifica-asistentes-2026-10-22.csv" download>Descargar las 39 comprobaciones en CSV</a></p>
 
             <h2 id="ejemplo">Ejemplo completo: verificar una recomendación de software</h2>
             <p>Imagina que una IA responde: “La herramienta Alfa es la mejor para un equipo de cinco personas porque tiene plan gratuito ilimitado, almacena datos en tu país y exporta reportes contables compatibles con la autoridad fiscal”. La frase parece concreta, pero contiene al menos cuatro afirmaciones:</p>

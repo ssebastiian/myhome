@@ -158,6 +158,58 @@ img {
   gap: clamp(2rem, 5vw, 4rem);
 }
 
+.reconciliation-preview {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.reconciliation-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.reconciliation-preview caption {
+  padding-bottom: 0.85rem;
+  text-align: left;
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.reconciliation-preview th,
+.reconciliation-preview td {
+  padding: 0.55rem 0.35rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.reconciliation-preview tbody th {
+  font-family: ui-monospace, monospace;
+}
+
+.preview-status {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  background: var(--surface-strong);
+  color: var(--accent-dark);
+}
+
+.preview-status-review {
+  background: #fff1d7;
+  color: #704515;
+}
+
+.reconciliation-preview p {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .eyebrow {
   margin: 0 0 0.8rem;
   color: var(--accent);
