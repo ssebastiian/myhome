@@ -149,7 +149,7 @@ test("todos los bloques JSON-LD contienen JSON válido", () => {
       blocks += 1;
     }
   }
-  assert.equal(blocks, 19);
+  assert.equal(blocks, 20);
 });
 
 test("los enlaces y fragmentos internos de los HTML apuntan a destinos existentes", () => {
@@ -185,17 +185,17 @@ test("cada HTML mantiene identificadores únicos", () => {
   }
 });
 
-test("el inventario editorial coincide con diez guías y quince descargas", () => {
+test("el inventario editorial coincide con once guías y dieciséis descargas", () => {
   const articleFiles = fs.readdirSync(path.join(root, "articles")).filter((file) => file.endsWith(".html"));
   const downloadFiles = fs.readdirSync(path.join(root, "downloads")).filter((file) => !file.startsWith("."));
   const library = fs.readFileSync(path.join(root, "pages/articles.html"), "utf8");
   const resources = fs.readFileSync(path.join(root, "pages/resources.html"), "utf8");
 
-  assert.equal(articleFiles.length, 10);
-  assert.equal(downloadFiles.length, 15);
-  assert.match(library, /10 guías seleccionadas/);
-  assert.match(library, /15 recursos descargables/);
-  assert.match(resources, /15 descargas directas/);
+  assert.equal(articleFiles.length, 11);
+  assert.equal(downloadFiles.length, 16);
+  assert.match(library, /11 guías seleccionadas/);
+  assert.match(library, /16 recursos descargables/);
+  assert.match(resources, /16 descargas directas/);
   assert.doesNotMatch(library, /siete (?:plantillas|recursos)/i);
 });
 
@@ -213,13 +213,13 @@ test("cada guía muestra autoría, método, fuentes, límites y fechas", () => {
   }
 });
 
-test("el cargador de AdSense se limita a nueve guías y excluye la guía con la cotización", () => {
+test("el cargador de AdSense se limita a diez guías y excluye la guía con la cotización", () => {
   const filesWithLoader = htmlFiles.filter((file) => {
     const html = fs.readFileSync(path.join(root, file), "utf8");
     return html.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js");
   });
 
-  assert.equal(filesWithLoader.length, 9);
+  assert.equal(filesWithLoader.length, 10);
   assert.ok(filesWithLoader.every((file) => file.startsWith("articles/")), filesWithLoader.join(", "));
   assert.ok(!filesWithLoader.includes("articles/cruzar-pedidos-y-pagos-en-excel.html"));
 });
