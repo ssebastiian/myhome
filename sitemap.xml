@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://topiapps.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/pages/articles</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/pages/resources</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/pages/about</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/pages/editorial-policy</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://topiapps.com/pages/autor-sebastian-carrillo</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/pages/contact</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topiapps.com/articles/que-datos-puedes-compartir-con-una-ia</loc>
@@ -62,6 +62,10 @@
   </url>
   <url>
     <loc>https://topiapps.com/articles/cruzar-pedidos-y-pagos-en-excel</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://topiapps.com/articles/control-de-inventario-en-excel</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

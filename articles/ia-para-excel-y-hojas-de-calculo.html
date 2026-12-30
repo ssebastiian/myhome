@@ -3,50 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Laboratorio de fórmulas con IA para Excel y Sheets | TopiApps</title>
-    <meta name="description" content="Laboratorio reproducible con CSV, fórmula exacta, resultado esperado y casos límite para revisar una fórmula propuesta por IA en Excel o Google Sheets." />
+    <title>SUMAR.SI.CONJUNTO con fechas: ejemplo y errores | TopiApps</title>
+    <meta name="description" content="Usa SUMAR.SI.CONJUNTO con fechas y vendedor. Ejemplo resuelto para descargar y cuatro errores que dan un total equivocado sin mostrar ningún aviso." />
     <meta name="robots" content="index, follow" />
     <meta name="google-adsense-account" content="ca-pub-9439862036060464" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9439862036060464" crossorigin="anonymous"></script>
     <link rel="icon" type="image/svg+xml" href="/assets/topiapps-icon.svg" />
     <link rel="canonical" href="https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo" />
-    <meta property="og:title" content="Laboratorio de fórmulas con IA para Excel y Google Sheets" />
-    <meta property="og:description" content="CSV, fórmula exacta, resultado esperado y casos límite para revisar una fórmula antes de usarla." />
+    <meta property="og:title" content="Sumar ventas por vendedor y fecha en Excel" />
+    <meta property="og:description" content="Usa SUMAR.SI.CONJUNTO con fechas y vendedor. Ejemplo resuelto para descargar y cuatro errores que dan un total equivocado sin mostrar ningún aviso." />
     <meta property="og:type" content="article" />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:url" content="https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo" />
-    <meta property="og:image" content="https://topiapps.com/assets/hero-topiapps.png" />
+    <meta property="og:image" content="https://topiapps.com/assets/laboratorio-caso-base.png" />
     <script type="application/ld+json">
 {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "Laboratorio de fórmulas con IA para Excel y Google Sheets",
-      "description": "Laboratorio reproducible con CSV, fórmula exacta, resultado esperado y casos límite para revisar una fórmula propuesta por IA en Excel o Google Sheets.",
-      "inLanguage": "es",
-      "url": "https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo",
-      "image": "https://topiapps.com/assets/hero-topiapps.png",
-      "dateModified": "2026-08-12",
-      "datePublished": "2026-06-18",
-      "author": {
-            "@type": "Person",
-            "name": "Sebastián Carrillo",
-            "url": "https://topiapps.com/pages/autor-sebastian-carrillo"
-      },
-      "publisher": {
-            "@type": "Organization",
-            "name": "TopiApps",
-            "url": "https://topiapps.com/",
-            "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://topiapps.com/assets/topiapps-icon.svg"
-            }
-      },
-      "isPartOf": {
-            "@type": "WebSite",
-            "name": "TopiApps",
-            "url": "https://topiapps.com/"
-      },
-      "mainEntityOfPage": "https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo"
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Sumar ventas por vendedor y fecha en Excel",
+  "description": "Usa SUMAR.SI.CONJUNTO con fechas y vendedor. Ejemplo resuelto para descargar y cuatro errores que dan un total equivocado sin mostrar ningún aviso.",
+  "inLanguage": "es",
+  "url": "https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo",
+  "image": "https://topiapps.com/assets/laboratorio-caso-base.png",
+  "datePublished": "2026-06-18",
+  "dateModified": "2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Sebastián Carrillo",
+    "url": "https://topiapps.com/pages/autor-sebastian-carrillo"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TopiApps",
+    "url": "https://topiapps.com/"
+  },
+  "mainEntityOfPage": "https://topiapps.com/articles/ia-para-excel-y-hojas-de-calculo"
 }
     </script>
     <link rel="stylesheet" href="/styles.css" />
@@ -69,137 +60,76 @@
     <main id="contenido">
       <section class="page-hero">
         <div class="container">
-          <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/pages/articles">Artículos</a><span>/</span><span>Datos IA</span></div>
-          <p class="eyebrow">Datos IA</p>
-          <h1>Laboratorio de fórmulas con IA para Excel y Google Sheets</h1>
-          <p class="page-intro">Descarga una tabla pequeña, aplica una fórmula concreta y comprueba por qué el resultado esperado es 150 antes de llevar una sugerencia de IA a una hoja real.</p>
-          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>Prueba reproducible</span><span>Publicado: 18 de junio de 2026</span><span>Actualizado: 12 de agosto de 2026</span></p>
-          <p class="article-disclosure"><strong>Transparencia de producción:</strong> se utilizó IA como apoyo para organizar y revisar el borrador. La selección de fuentes, los límites y la publicación quedan bajo responsabilidad editorial de Sebastián Carrillo.</p>
-          <p class="article-disclosure"><strong>Alcance de la comprobación:</strong> TopiApps verificó la suma y las reglas de inclusión de forma aritmética. No ejecutó la fórmula en una versión concreta de Excel o Google Sheets ni comparó respuestas de asistentes de IA.</p>
+          <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/pages/articles">Artículos</a><span>/</span><span>Fórmulas</span></div>
+          <h1>Sumar ventas por vendedor y fecha en Excel</h1>
+          <p class="page-intro">Una fórmula puede dar un total equivocado sin mostrar ningún error. Aquí tienes una que funciona, un archivo para probarla y los cuatro fallos que conviene revisar.</p>
+          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>Publicado: 18 de junio de 2026</span><span>Actualizado: 30 de diciembre de 2026</span></p>
+          <p class="article-disclosure">Esta página y sus archivos se prepararon con ayuda de IA. Los datos son ficticios y los cálculos se ejecutaron; <a href="#alcance">aquí está cómo se probó</a>.</p>
         </div>
       </section>
       <section class="section">
         <div class="container page-layout">
           <article class="copy-block" id="laboratorio">
-            <div class="key-takeaway">
-              <h2>El resultado esperado se escribe antes que la fórmula</h2>
-              <p>En este laboratorio, solo deben sumarse las ventas numéricas de Laura ocurridas durante mayo de 2026. Las dos filas que cumplen esas condiciones valen 100 y 50; por tanto, el resultado esperado es <strong>150</strong>.</p>
-            </div>
+            <h2 id="formula">La fórmula</h2>
+            <p>Con vendedor en la columna B, fecha en la A y monto en la C:</p>
+            <div class="method-box"><p><code>=SUMAR.SI.CONJUNTO(C2:C8;B2:B8;"Laura";A2:A8;"&gt;="&amp;FECHA(2026;5;1);A2:A8;"&lt;"&amp;FECHA(2026;6;1))</code></p></div>
+            <p>En inglés y con comas:</p>
+            <div class="method-box"><p><code>=SUMIFS(C2:C8,B2:B8,"Laura",A2:A8,"&gt;="&amp;DATE(2026,5,1),A2:A8,"&lt;"&amp;DATE(2026,6,1))</code></p></div>
+            <p>Primero va lo que sumas y después cada pareja de columna y condición. Todos los rangos deben tener el mismo tamaño. El límite final es “antes del 1 de junio”; más abajo verás por qué es más seguro que “hasta el 31 de mayo”.</p>
 
-            <p>Una fórmula propuesta por IA puede parecer correcta porque usa nombres de funciones conocidos. La comprobación útil no consiste en volver a preguntarle al asistente si está seguro, sino en ejecutar la fórmula sobre una muestra donde ya conoces la respuesta y has preparado casos capaces de revelar un error.</p>
-            <p>Este ejercicio utiliza datos ficticios y una sola pregunta. No evalúa cuál asistente escribe mejores fórmulas ni demuestra compatibilidad universal entre versiones, idiomas o configuraciones regionales.</p>
+            <h2 id="archivo">El ejemplo: ventas de Laura en mayo</h2>
+            <p>Son siete filas ficticias con trampas a propósito: una venta de otro mes, otra de Carlos, un monto vacío y otro que dice “pendiente”. Solo cumplen la venta del 10 de mayo (100) y la del 31 (50). El total correcto es <strong>150</strong>.</p>
+            <figure class="sheet-figure"><a href="/assets/laboratorio-caso-base.png"><img src="/assets/laboratorio-caso-base.png" width="1616" height="355" alt="Siete filas de ventas y un total calculado de 150. También se detecta un monto guardado como texto." loading="lazy" /></a><figcaption>La fórmula da 150 y un control aparte avisa que hay un monto escrito como texto.</figcaption></figure>
+            <div class="hero-actions"><a class="button primary download-link" href="/downloads/laboratorio-formulas-resuelto.xlsx" download>Descargar ejemplo resuelto (.xlsx)</a><a href="/downloads/laboratorio-formulas-hojas-calculo.csv" download>Solo los datos (CSV)</a></div>
 
-            <nav class="method-box" aria-label="Contenido del laboratorio">
-              <h2>Ruta del laboratorio</h2>
-              <ol class="content-index">
-                <li><a href="#alcance">Distinguir lo comprobado de lo pendiente</a></li>
-                <li><a href="#archivo">Descargar y revisar el conjunto de datos</a></li>
-                <li><a href="#formula">Aplicar la fórmula exacta</a></li>
-                <li><a href="#aritmetica">Comprobar el resultado 150</a></li>
-                <li><a href="#limites">Ejecutar casos límite</a></li>
-                <li><a href="#registro">Registrar el resultado obtenido</a></li>
-              </ol>
-            </nav>
+            <h2 id="errores">Cuatro errores que dan un total falso sin avisar</h2>
+            <p>En los cuatro casos el total correcto sigue siendo 150, pero la hoja muestra <strong>100</strong>. No aparece ningún mensaje de error. Cada caso está en una pestaña del archivo.</p>
+            <h3>1. La fecha tiene hora</h3>
+            <p>Muchos sistemas exportan <code>31/05/2026 18:30</code>. Si el límite es <code>"&lt;="&amp;FECHA(2026;5;31)</code>, Excel entiende “hasta las 00:00 del 31” y deja fuera las ventas de ese día. Con <code>"&lt;"&amp;FECHA(2026;6;1)</code> el resultado vuelve a 150.</p>
+            <figure class="sheet-figure"><a href="/assets/laboratorio-error-hora.png"><img src="/assets/laboratorio-error-hora.png" width="1616" height="355" alt="La venta del 31 de mayo a las 18:30 no se suma y el total calculado es 100 en lugar de 150." loading="lazy" /></a><figcaption>Con el límite “hasta el 31 de mayo” se pierde la venta de las 18:30.</figcaption></figure>
+            <h3>2. La fecha es texto</h3>
+            <p>Se ve igual que una fecha, pero no se puede comparar. Para contar cuántas hay:</p>
+            <div class="method-box"><p><code>=SUMAPRODUCTO(--ESTEXTO(A2:A8))</code></p></div>
+            <p>Si da más de cero, selecciona la columna y usa <strong>Datos → Texto en columnas</strong>, con formato de fecha DMA.</p>
+            <h3>3. El monto es texto</h3>
+            <p>Pasa con importes copiados de una web o un CSV. Usa la misma prueba con la columna C. En el ejemplo base ya da 1, por la palabra “pendiente”; con el 50 guardado como texto da 2.</p>
+            <h3>4. Hay un espacio después del nombre</h3>
+            <p><code>"Laura "</code> no es igual a <code>"Laura"</code>. Esta prueba cuenta los nombres con espacios de más:</p>
+            <div class="method-box"><p><code>=SUMAPRODUCTO(--(LARGO(B2:B8)&lt;&gt;LARGO(ESPACIOS(B2:B8))))</code></p></div>
+            <p>Las mayúsculas, en cambio, no afectan: con “laura” el total siguió siendo 150.</p>
 
-            <h2 id="alcance">Qué comprobó TopiApps y qué no</h2>
-            <table class="review-table">
-              <thead><tr><th>Estado</th><th>Alcance</th></tr></thead>
-              <tbody>
-                <tr><th>Comprobado</th><td>La estructura del CSV, las siete filas de prueba, las condiciones de inclusión y la suma manual 100 + 50 = 150.</td></tr>
-                <tr><th>No ejecutado</th><td>La fórmula no fue pegada ni calculada por TopiApps en una versión concreta de Excel o Google Sheets.</td></tr>
-                <tr><th>No comparado</th><td>No se pidió esta fórmula a varios asistentes ni se midieron precisión, velocidad o consistencia entre productos.</td></tr>
-                <tr><th>Debe comprobar el lector</th><td>Importación de fechas, idioma de funciones, separador regional y comportamiento de su versión o cuenta.</td></tr>
-              </tbody>
-            </table>
-            <p>Esta separación evita presentar una revisión aritmética como una prueba de producto. Si reproduces el ejercicio, registra aplicación, versión, idioma, fórmula utilizada y valor obtenido.</p>
+            <h2 id="limites">Prueba la fórmula cambiando un dato</h2>
+            <p>Que dé 150 una vez no basta. Estos cambios, hechos de uno en uno, confirman que cada condición funciona:</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Resultados al cambiar un dato"><table class="review-table"><thead><tr><th scope="col">Cambio</th><th scope="col">Total calculado</th><th scope="col">Qué demuestra</th></tr></thead><tbody>
+              <tr><th scope="row">Mover la venta del 31 de mayo al 1 de junio</th><td>100</td><td>Junio queda fuera.</td></tr>
+              <tr><th scope="row">Mover la venta de 80 al 31 de mayo</th><td>230</td><td>El último día de mayo sí cuenta.</td></tr>
+              <tr><th scope="row">Cambiar Carlos por Laura</th><td>350</td><td>El filtro de vendedor funciona.</td></tr>
+              <tr><th scope="row">Cambiar “pendiente” por 25</th><td>175</td><td>Un monto válido entra en la suma.</td></tr>
+              <tr><th scope="row">Borrar el monto de 100</th><td>50</td><td>Una celda vacía no suma.</td></tr>
+            </tbody></table></div>
 
-            <h2 id="archivo">1. Descarga el conjunto de datos</h2>
-            <p><a class="button secondary download-link" href="/downloads/laboratorio-formulas-hojas-calculo.csv" download>Descargar CSV del laboratorio</a></p>
-            <p>Al importarlo, la fila 1 contiene los encabezados y las filas 2 a 8 contienen estos casos:</p>
-            <table class="review-table">
-              <thead><tr><th>Fila</th><th>Fecha</th><th>Vendedor</th><th>Monto</th><th>Función del caso</th></tr></thead>
-              <tbody>
-                <tr><th>2</th><td>10/05/2026</td><td>Laura</td><td>100</td><td>Caso normal: incluir.</td></tr>
-                <tr><th>3</th><td>31/05/2026</td><td>Laura</td><td>50</td><td>Último día del periodo: incluir.</td></tr>
-                <tr><th>4</th><td>01/06/2026</td><td>Laura</td><td>80</td><td>Fuera del periodo: excluir.</td></tr>
-                <tr><th>5</th><td>20/05/2026</td><td>Laura</td><td>vacío</td><td>Celda vacía: no suma.</td></tr>
-                <tr><th>6</th><td>15/05/2026</td><td>Carlos</td><td>200</td><td>Vendedor distinto: excluir.</td></tr>
-                <tr><th>7</th><td>30/04/2026</td><td>Laura</td><td>30</td><td>Día anterior al periodo: excluir.</td></tr>
-                <tr><th>8</th><td>21/05/2026</td><td>Laura</td><td>pendiente</td><td>Texto en monto: detectar y corregir.</td></tr>
-              </tbody>
-            </table>
-            <p>Antes de calcular, confirma que la columna A fue reconocida como fecha y que los valores 100, 50, 80, 200 y 30 son números. El texto <em>pendiente</em> es intencional: representa un problema de calidad que no debe convertirse silenciosamente en una venta.</p>
+            <h2 id="ia">Si la fórmula te la dio una IA</h2>
+            <p>Trátala igual: calcula a mano el total de unas pocas filas, compáralo y luego cambia un dato. Al pedirla, dile qué hay en cada columna, el idioma de tu Excel, el separador y si las fechas llevan hora. Por ejemplo:</p>
+            <div class="method-box"><p>“Tengo fechas con hora en A, vendedores en B y montos en C, filas 2 a 8. Quiero sumar las ventas de Laura en mayo de 2026, con todo el día 31 incluido. Excel en español, separador punto y coma.”</p></div>
+            <p>No hace falta pegar datos de clientes. Con los nombres de las columnas y unas filas inventadas alcanza.</p>
 
-            <h2 id="formula">2. Usa una fórmula exacta y visible</h2>
-            <p>Con funciones en español y punto y coma como separador, escribe en una celda vacía:</p>
-            <div class="method-box"><p><code>=SUMAR.SI.CONJUNTO(C2:C8;B2:B8;"Laura";A2:A8;">="&amp;FECHA(2026;5;1);A2:A8;"&lt;"&amp;FECHA(2026;6;1))</code></p></div>
-            <p>Si tu hoja usa funciones en inglés y coma como separador, la expresión equivalente es:</p>
-            <div class="method-box"><p><code>=SUMIFS(C2:C8,B2:B8,"Laura",A2:A8,">="&amp;DATE(2026,5,1),A2:A8,"&lt;"&amp;DATE(2026,6,1))</code></p></div>
-            <p>Usar “anterior al 1 de junio” como límite superior evita depender del número de días del mes y también excluye valores del 1 de junio. Si la aplicación rechaza la fórmula, revisa primero idioma y separadores; no cambies las condiciones al azar hasta que deje de mostrar un error.</p>
-
-            <h2 id="aritmetica">3. Comprueba por qué debe devolver 150</h2>
-            <p>La fórmula aplica tres filtros: vendedor igual a Laura, fecha igual o posterior al 1 de mayo y fecha anterior al 1 de junio. Solo dos montos numéricos pasan los tres filtros:</p>
-            <div class="method-box">
-              <p><strong>10 de mayo, Laura:</strong> 100.</p>
-              <p><strong>31 de mayo, Laura:</strong> 50.</p>
-              <p><strong>Suma esperada:</strong> 100 + 50 = 150.</p>
-            </div>
-            <p>Los valores 80 y 30 pertenecen a fechas fuera de mayo; 200 corresponde a Carlos; la celda vacía no aporta valor; y <em>pendiente</em> no es un monto válido. Si obtienes 460, probablemente sumaste toda la columna numérica sin aplicar los criterios. Si obtienes 100, revisa si el 31 de mayo fue importado como texto o si el límite final lo excluye.</p>
-
-            <h2 id="limites">4. Cambia un dato cada vez</h2>
-            <p>Después de obtener 150, duplica la hoja y realiza estas modificaciones por separado. Volver al archivo original entre pruebas impide mezclar efectos.</p>
-            <table class="review-table">
-              <thead><tr><th>Cambio aislado</th><th>Resultado esperado</th><th>Qué comprueba</th></tr></thead>
-              <tbody>
-                <tr><th>Mover la fila del 31 de mayo al 1 de junio</th><td>100</td><td>El límite superior excluye junio.</td></tr>
-                <tr><th>Mover la venta de 80 del 1 de junio al 31 de mayo</th><td>230</td><td>El último día de mayo sigue incluido.</td></tr>
-                <tr><th>Cambiar Carlos por Laura</th><td>350</td><td>El criterio de vendedor controla la fila de 200.</td></tr>
-                <tr><th>Reemplazar “pendiente” por 25</th><td>175</td><td>Un monto válido de Laura en mayo se incorpora.</td></tr>
-                <tr><th>Vaciar el monto 100</th><td>50</td><td>Una celda vacía no se trata como una venta.</td></tr>
-              </tbody>
-            </table>
-            <p>Estos resultados también fueron derivados aritméticamente; TopiApps no afirma haberlos ejecutado en Excel o Sheets. Al reproducirlos, conserva una copia o captura de cada resultado, incluso si la fórmula falla.</p>
-
-            <h2>5. Si pides ayuda a una IA, conserva la primera respuesta</h2>
-            <p>Una instrucción comparable puede ser:</p>
-            <div class="method-box"><p>“Con la tabla de A1:E8, escribe una sola fórmula para sumar los montos numéricos de Laura desde el 1 de mayo de 2026 inclusive hasta el 1 de junio de 2026 exclusivo. Mi hoja usa funciones en [español/inglés] y separador [punto y coma/coma]. Explica qué ocurre con una celda vacía y con el texto ‘pendiente’. No cambies los datos”.</p></div>
-            <p>Guarda la primera salida antes de corregirla. Luego compárala con las condiciones y los resultados esperados de este laboratorio. Que la fórmula sea distinta no la vuelve incorrecta; debe producir los mismos resultados en el caso base y en cada modificación aislada.</p>
-
-            <h2 id="registro">6. Registra la ejecución sin exagerar el alcance</h2>
-            <table class="review-table">
-              <tbody>
-                <tr><th>Aplicación y versión</th><td>[Excel o Google Sheets; versión, cuenta o fecha]</td></tr>
-                <tr><th>Idioma y separador</th><td>[español + punto y coma / inglés + coma / otro]</td></tr>
-                <tr><th>Fórmula utilizada</th><td>[copia exacta]</td></tr>
-                <tr><th>Resultado base</th><td>[valor obtenido; esperado: 150]</td></tr>
-                <tr><th>Casos límite</th><td>[resultado obtenido frente al esperado]</td></tr>
-                <tr><th>Origen de la fórmula</th><td>[escrita manualmente o asistente, modelo y fecha]</td></tr>
-                <tr><th>Decisión</th><td>[aceptar para este alcance / corregir / descartar]</td></tr>
-              </tbody>
-            </table>
-            <p>Superar siete filas ficticias no certifica una hoja de producción. Antes de usar la fórmula con pagos, impuestos, inventario o nómina, trabaja sobre una copia, valida tipos de datos, concilia el total con una ruta independiente y pide revisión a la persona responsable.</p>
-
-            <h2>Qué aprendemos del laboratorio</h2>
-            <p>El valor no está en memorizar <code>SUMAR.SI.CONJUNTO</code>, sino en construir una prueba que pueda refutar una respuesta plausible. Un resultado esperado previo, límites de fecha explícitos y cambios aislados permiten saber qué condición falló. Ese mismo patrón puede adaptarse a búsquedas, conteos o clasificaciones sin asumir que una fórmula generada ya está lista.</p>
-
-            <section class="source-box" aria-labelledby="fuentes-hojas">
-              <h2 id="fuentes-hojas">Documentación de la función</h2>
+            <section class="source-box" id="alcance" aria-labelledby="fuentes-hojas">
+              <h2 id="fuentes-hojas">Cómo se probó y fuentes</h2>
+              <p>Las 12 pestañas del archivo se calcularon en LibreOffice 25.8.7 el 30 de diciembre de 2026 y las imágenes salen de esa ejecución. Aún no se ha repetido la prueba en Excel de escritorio ni en Google Sheets.</p>
               <ul class="source-list">
-                <li><a href="https://support.microsoft.com/excel">Microsoft — ayuda y aprendizaje de Excel</a><small>Referencia oficial para comprobar nombres, sintaxis y comportamiento en Excel.</small></li>
-                <li><a href="https://support.google.com/docs/answer/3238496?hl=es">Google — función SUMAR.SI.CONJUNTO</a><small>Referencia oficial de la función y sus criterios en Google Sheets.</small></li>
+                <li><a href="https://support.microsoft.com/es-es/office/sumar-si-conjunto-funci%C3%B3n-sumar-si-conjunto-c9e748f5-7ea7-455d-9406-611cebce642b">Microsoft: función SUMAR.SI.CONJUNTO</a><small>Orden de los argumentos y tamaño de los rangos.</small></li>
+                <li><a href="https://support.google.com/docs/answer/3238496?hl=es">Google: función SUMAR.SI.CONJUNTO</a><small>Sintaxis en Google Sheets.</small></li>
               </ul>
-              <p><small>Documentación consultada el 24 de julio de 2026. El conjunto de datos, los casos límite y los cálculos manuales fueron revisados el 12 de agosto de 2026.</small></p>
             </section>
-            <section class="author-box" aria-labelledby="autor-hojas"><div class="author-monogram" aria-hidden="true">SC</div><div><h2 id="autor-hojas">Sobre el autor</h2><p><a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a> edita TopiApps y prepara muestras ficticias para separar el resultado esperado de la salida de una herramienta.</p></div></section>
+            <section class="author-box" aria-labelledby="autor-hojas"><div class="author-monogram" aria-hidden="true">SC</div><div><h2 id="autor-hojas">Sobre el autor</h2><p><a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a> edita TopiApps. Si obtienes otro total con el mismo archivo, puedes <a href="/pages/contact">reportarlo</a>.</p></div></section>
           </article>
           <aside class="sidebar-stack">
-            <div class="contact-card"><span class="contact-tag">Archivo de prueba</span><p><a href="/downloads/laboratorio-formulas-hojas-calculo.csv" download>Descargar las siete filas del laboratorio</a>.</p></div>
-            <div class="contact-card"><h3>Relacionado</h3><p><a href="/articles/como-verificar-respuestas-de-ia-metodo-practico">Verificar respuestas de IA</a><br /><a href="/articles/como-evaluar-herramienta-ia-antes-de-pagar">Evaluar una herramienta</a><br /><a href="/articles/calcular-costo-real-ia-en-un-equipo">Calcular el costo real</a></p></div>
+            <div class="contact-card"><h2>Relacionado</h2><p><a href="/articles/control-de-inventario-en-excel">Control de inventario en Excel</a><br /><a href="/articles/cruzar-pedidos-y-pagos-en-excel">Cruzar pedidos y pagos</a><br /><a href="/articles/como-verificar-respuestas-de-ia-metodo-practico">Verificar respuestas de IA</a></p></div>
           </aside>
         </div>
       </section>
     </main>
-    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/">TopiApps</a><p>Guías independientes para elegir y usar IA con evidencia.</p></div><div><h3>Secciones</h3><a href="/pages/articles">Artículos</a><a href="/pages/resources">Recursos</a><a href="/pages/editorial-policy">Política editorial</a><a href="/pages/contact">Contacto</a></div><div><h3>Legal</h3><a href="/pages/privacy">Privacidad</a><a href="/pages/terms">Términos</a></div></div></footer>
+    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/">TopiApps</a><p>Guías y plantillas para equipos pequeños.</p></div><div><h3>Secciones</h3><a href="/pages/articles">Artículos</a><a href="/pages/resources">Recursos</a><a href="/pages/editorial-policy">Política editorial</a><a href="/pages/contact">Contacto</a></div><div><h3>Legal</h3><a href="/pages/privacy">Privacidad</a><a href="/pages/terms">Términos</a></div></div></footer>
     <script src="/main.js"></script>
   </body>
 </html>

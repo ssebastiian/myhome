@@ -1271,3 +1271,39 @@ h3 {
     margin-top: 1.75rem;
   }
 }
+
+.sheet-figure {
+  margin: 1.5rem 0;
+}
+
+.sheet-figure img {
+  display: block;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sheet-figure figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.copy-block .method-box code {
+  overflow-wrap: anywhere;
+}
+
+/* Evita que las tablas anchas ensanchen toda la página en móvil. */
+.page-layout > *,
+.section-heading,
+.table-scroll {
+  min-width: 0;
+}
+
+.copy-block .table-scroll .review-table {
+  min-width: 560px;
+}
+
+.copy-block > h2:not(:first-child) {
+  margin-top: 2.4rem;
+}

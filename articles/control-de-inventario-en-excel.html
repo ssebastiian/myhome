@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Control de inventario en Excel: plantilla gratis | TopiApps</title>
+    <meta name="description" content="Plantilla gratis de Excel para controlar entradas, salidas y stock mínimo. Incluye un ejemplo resuelto para encontrar diferencias con el conteo físico." />
+    <meta name="robots" content="index, follow" />
+    <meta name="google-adsense-account" content="ca-pub-9439862036060464" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9439862036060464" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/svg+xml" href="/assets/topiapps-icon.svg" />
+    <link rel="canonical" href="https://topiapps.com/articles/control-de-inventario-en-excel" />
+    <meta property="og:title" content="Control de inventario en Excel con plantilla gratis" />
+    <meta property="og:description" content="Plantilla gratis de Excel para controlar entradas, salidas y stock mínimo. Incluye un ejemplo resuelto para encontrar diferencias con el conteo físico." />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://topiapps.com/articles/control-de-inventario-en-excel" />
+    <meta property="og:image" content="https://topiapps.com/assets/inventario-productos.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Control de inventario en Excel con plantilla gratis",
+  "description": "Plantilla gratis de Excel para controlar entradas, salidas y stock mínimo. Incluye un ejemplo resuelto para encontrar diferencias con el conteo físico.",
+  "inLanguage": "es",
+  "url": "https://topiapps.com/articles/control-de-inventario-en-excel",
+  "image": "https://topiapps.com/assets/inventario-productos.png",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Sebastián Carrillo",
+    "url": "https://topiapps.com/pages/autor-sebastian-carrillo"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TopiApps",
+    "url": "https://topiapps.com/"
+  },
+  "mainEntityOfPage": "https://topiapps.com/articles/control-de-inventario-en-excel"
+}
+    </script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/">TopiApps</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+        <nav class="site-nav" aria-label="Principal">
+          <a href="/">Inicio</a>
+          <a href="/pages/articles">Artículos</a><a href="/pages/resources">Recursos</a>
+          <a href="/pages/about">Nosotros</a>
+          <a href="/pages/contact">Contacto</a>
+
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/pages/articles">Artículos</a><span>/</span><span>Inventario</span></div>
+          <h1>Control de inventario en Excel con plantilla gratis</h1>
+          <p class="page-intro">Anota lo que entra y lo que sale. La hoja calcula cuánto te queda, te avisa qué reponer y te ayuda a descubrir por qué no cuadra con el estante.</p>
+          <p class="mini-meta"><span>Por <a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a></span><span>Publicado: 30 de diciembre de 2026</span></p>
+          <p class="article-disclosure">Esta página y sus archivos se prepararon con ayuda de IA. Los datos son ficticios y los cálculos se ejecutaron; <a href="#fuentes-inventario">aquí está cómo se probó</a>.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container page-layout">
+          <article class="copy-block">
+            <h2 id="descarga">Descarga la plantilla</h2>
+            <p>El archivo trae una papelería ficticia con 8 productos y 12 movimientos. Úsala primero con esos datos y luego cámbialos por los tuyos. Admite 100 productos y 500 movimientos, no tiene macros y no pide registro.</p>
+            <p><a class="button primary download-link" href="/downloads/control-inventario.xlsx" download>Descargar plantilla de inventario (.xlsx)</a></p>
+            <p>Si Excel la abre en Vista protegida, pulsa <strong>Habilitar edición</strong> para que las fórmulas respondan a tus cambios.</p>
+            <figure class="sheet-figure"><a href="/assets/inventario-productos.png"><img src="/assets/inventario-productos.png" width="1640" height="589" alt="Hoja Productos con ocho artículos. Cuaderno y bolígrafo aparecen en Reponer, marcador en Agotado y tijera en Revisar con stock de menos 3." loading="lazy" /></a><figcaption>Hoja Productos con los datos de ejemplo. Escribes en lo amarillo; lo verde se calcula.</figcaption></figure>
+
+            <h2 id="usar">Cómo usarla con tus productos</h2>
+            <ol>
+              <li><strong>Carga los productos.</strong> En la hoja Productos escribe código, nombre, unidades que tienes hoy, stock mínimo y costo por unidad. Borra solo las celdas amarillas del ejemplo.</li>
+              <li><strong>Usa códigos con letras,</strong> como <code>CUA-01</code>. Con códigos como 001 y 1, Excel puede tratarlos como el mismo número al contar.</li>
+              <li><strong>Anota cada cambio en Movimientos.</strong> Una compra es Entrada; una venta, un daño o una pérdida es Salida. La cantidad siempre va en positivo.</li>
+              <li><strong>Mira la columna Revisión.</strong> Si no dice OK, esa fila no se está contando.</li>
+              <li><strong>Mira la columna Estado</strong> antes de comprar.</li>
+            </ol>
+            <figure class="sheet-figure"><a href="/assets/inventario-movimientos.png"><img src="/assets/inventario-movimientos.png" width="1632" height="732" alt="Hoja Movimientos con doce filas. La fila del 11 de diciembre usa el código CUA-1 y muestra Código no existe." loading="lazy" /></a><figcaption>El código CUA-1 no existe en Productos, así que esa salida queda marcada y fuera del cálculo.</figcaption></figure>
+
+            <h2 id="estados">Qué significa cada estado</h2>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Estados de la plantilla"><table class="review-table"><thead><tr><th scope="col">Estado</th><th scope="col">Cuándo aparece</th><th scope="col">Qué hacer</th></tr></thead><tbody>
+              <tr><th scope="row">Bien</th><td>El stock supera el mínimo.</td><td>Nada por ahora.</td></tr>
+              <tr><th scope="row">Reponer</th><td>El stock es igual o menor que el mínimo.</td><td>Inclúyelo en la próxima compra.</td></tr>
+              <tr><th scope="row">Agotado</th><td>El stock es exactamente cero.</td><td>Compra o avisa que no hay.</td></tr>
+              <tr><th scope="row">Revisar</th><td>El stock es negativo.</td><td>Falta registrar una entrada o sobra una salida.</td></tr>
+              <tr><th scope="row">Código repetido</th><td>El mismo código está en dos filas de Productos.</td><td>Deja una sola fila por producto.</td></tr>
+            </tbody></table></div>
+
+            <h2 id="ejemplo">El ejemplo tiene dos errores: encuéntralos con un conteo</h2>
+            <p>La columna <strong>Conteo físico</strong> es lo que cuentas a mano en el estante. La diferencia es ese conteo menos lo que dice la hoja. En el ejemplo, seis productos cuadran y dos no:</p>
+            <ul>
+              <li><strong>Cuaderno: la hoja dice 12 y contaste 8 (−4).</strong> En Movimientos hay una salida de 4 con el código <code>CUA-1</code>. Debía ser <code>CUA-01</code>.</li>
+              <li><strong>Tijera: la hoja dice −3 y contaste 7 (+10).</strong> No puedes vender más de lo que tienes, así que falta una entrada. En este caso, una compra de 10 que nadie anotó.</li>
+            </ul>
+            <p>Corrige el código en la fila 17 y agrega en la 19 una entrada de 10 para <code>TIJ-01</code>. Las ocho diferencias deben quedar en cero y el valor del inventario debe pasar de <strong>235,90</strong> a <strong>239,90</strong>.</p>
+            <p>Cuando tengas una diferencia real, busca primero un movimiento mal escrito o que falte. Si no aparece, registra el ajuste como Entrada o Salida y explica el motivo en Nota. Así queda el rastro, cosa que no pasa si cambias el stock inicial.</p>
+
+            <h2 id="minimo">Cómo elegir el stock mínimo</h2>
+            <p>Un punto de partida es lo que vendes al día por los días que tarda el proveedor, más unas unidades de reserva:</p>
+            <div class="method-box"><p><strong>Stock mínimo = venta diaria × días de entrega + reserva</strong></p><p>Si vendes 2 cuadernos al día, el proveedor tarda 5 días y quieres 5 de reserva: 2 × 5 + 5 = <strong>15</strong>.</p></div>
+            <p>Revísalo cuando cambien las ventas o el proveedor. En temporada escolar, por ejemplo, ese 15 se quedaría corto para una papelería.</p>
+
+            <h2 id="formulas">Las fórmulas, por si quieres hacer la tuya</h2>
+            <p>Las entradas de cada producto se suman así (en Salidas solo cambia la palabra):</p>
+            <div class="method-box"><p><code>=SUMAR.SI.CONJUNTO(Movimientos!$D$7:$D$506;Movimientos!$B$7:$B$506;$A7;Movimientos!$C$7:$C$506;"Entrada";Movimientos!$G$7:$G$506;"OK")</code></p></div>
+            <p>El stock actual es el inicial más las entradas menos las salidas:</p>
+            <div class="method-box"><p><code>=C7+F7-G7</code></p></div>
+            <p>Y esta es la versión corta del estado. El orden importa: si preguntas primero por el mínimo, un producto agotado saldría como Reponer.</p>
+            <div class="method-box"><p><code>=SI(H7&lt;0;"Revisar";SI(H7=0;"Agotado";SI(H7&lt;=D7;"Reponer";"Bien")))</code></p></div>
+            <p>El archivo añade controles para filas vacías y códigos repetidos. Si tu Excel separa con comas, cambia los puntos y coma. Para entender mejor la primera fórmula, mira el <a href="/articles/ia-para-excel-y-hojas-de-calculo">ejemplo de SUMAR.SI.CONJUNTO con fechas</a>.</p>
+
+            <h2 id="cierre">Cómo empezar un mes nuevo</h2>
+            <ol>
+              <li>Cuenta los productos y resuelve las diferencias.</li>
+              <li>Guarda una copia del archivo con el nombre del mes.</li>
+              <li>En la copia nueva, copia Stock actual y pégalo en Stock inicial con <strong>Pegado especial → Valores</strong>.</li>
+              <li>Borra enseguida las celdas amarillas de Movimientos y el Conteo físico. Hasta que lo hagas, los movimientos viejos se cuentan dos veces.</li>
+            </ol>
+
+            <h2 id="limites">Cuándo se queda corta</h2>
+            <p>La hoja usa un solo costo por producto. Si compras a precios distintos, el valor es aproximado y no sirve como cálculo contable. Tampoco maneja varias bodegas, lotes ni fechas de vencimiento. Si varias personas venden a la vez, un sistema de punto de venta evita que se pisen los cambios.</p>
+
+            <section class="source-box" aria-labelledby="fuentes-inventario">
+              <h2 id="fuentes-inventario">Cómo se probó</h2>
+              <p>La plantilla se calculó en LibreOffice 25.8.7 el 30 de diciembre de 2026: ejemplo inicial, ejemplo corregido, hoja vacía, 100 productos con 500 movimientos, códigos repetidos y siete tipos de fila incompleta o mal escrita. Las imágenes salen de esa ejecución. Aún no se ha probado en Excel de escritorio.</p>
+              <p>Referencia de la función: <a href="https://support.microsoft.com/es-es/office/sumar-si-conjunto-funci%C3%B3n-sumar-si-conjunto-c9e748f5-7ea7-455d-9406-611cebce642b">SUMAR.SI.CONJUNTO en Microsoft</a>.</p>
+            </section>
+            <section class="author-box" aria-labelledby="autor-inventario"><div class="author-monogram" aria-hidden="true">SC</div><div><h2 id="autor-inventario">Sobre el autor</h2><p><a href="/pages/autor-sebastian-carrillo">Sebastián Carrillo</a> edita TopiApps. Si algún resultado no coincide con el ejemplo, puedes <a href="/pages/contact">reportar el error</a>.</p></div></section>
+          </article>
+          <aside class="sidebar-stack">
+            <div class="contact-card"><h2>En esta guía</h2><p><a href="#usar">Usarla con tus productos</a><br /><a href="#estados">Qué significa cada estado</a><br /><a href="#ejemplo">Encontrar diferencias</a><br /><a href="#minimo">Elegir el stock mínimo</a><br /><a href="#cierre">Empezar un mes nuevo</a></p></div>
+            <div class="contact-card"><h2>Relacionado</h2><p><a href="/articles/cruzar-pedidos-y-pagos-en-excel">Cruzar pedidos y pagos</a><br /><a href="/articles/ia-para-excel-y-hojas-de-calculo">Sumar ventas por vendedor y fecha</a></p></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/">TopiApps</a><p>Guías y plantillas para equipos pequeños.</p></div><div><h3>Secciones</h3><a href="/pages/articles">Artículos</a><a href="/pages/resources">Recursos</a><a href="/pages/editorial-policy">Política editorial</a><a href="/pages/contact">Contacto</a></div><div><h3>Legal</h3><a href="/pages/privacy">Privacidad</a><a href="/pages/terms">Términos</a></div></div></footer>
+    <script src="/main.js"></script>
+  </body>
+</html>
