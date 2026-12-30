@@ -18,7 +18,8 @@ Replantear el modelo de ingresos de TopiApps. Priorizar una primera venta direct
 - El repositorio estaba limpio al empezar. `main` y su referencia local de `origin/main` apuntaban a `204fd0c`, que contiene la biblioteca. El commit `e72d780` contiene la prueba de asistentes. Remoto `https://github.com/ssebastiian/myhome.git`.
 
 - El 2026-12-30 el usuario volvió a pedir ayuda para lograr la aprobación de AdSense y dijo que lo han rechazado unas 20 veces. Se hizo un diagnóstico sin modificar el sitio. No hay bloqueo técnico público visible: `ads.txt`, robots, sitemap, `www` y artículos retirados (404) responden bien. Hipótesis principal, no confirmada por Google: biblioteca pequeña y mezclada (6 guías de IA y 1 de Excel), ninguna imagen o captura en el contenido, y una guía llamada “Laboratorio” que declara no haber ejecutado su fórmula. El usuario aprobó empezar por el laboratorio y una guía de inventario. Su meta es monetizar el sitio y dice no tener material propio; la idea anterior vino de otro asistente. Se mantiene la recomendación de no reenviar todavía y crecer en Excel para negocios pequeños.
-- El 2026-12-30 el usuario autorizó subir a `main` la guía de inventario y el laboratorio reescrito (8 guías y 13 descargas). No confirmó haber abierto las plantillas en Excel.
+- El 2026-12-30 el usuario autorizó subir a `main` la guía de inventario y el laboratorio reescrito (8 guías y 13 descargas). No confirmó haber abierto las plantillas en Excel. Publicado en `ace85a9` y verificado en producción.
+- El 2026-12-30 el usuario autorizó publicar la guía `flujo-de-caja-en-excel` con `downloads/flujo-de-caja-semanal.xlsx` (13 semanas, 300 movimientos, simulación de retraso en cobros). Sitio publicado: 9 guías y 14 descargas. No confirmó la prueba en Excel.
 
 ## Trabajo completado
 
@@ -39,7 +40,7 @@ Replantear el modelo de ingresos de TopiApps. Priorizar una primera venta direct
 
 - Priorizar experiencia propia, descargas verificables y utilidad para el lector. Evitar textos de relleno, tráfico comprado y pruebas inventadas.
 - El nuevo rechazo no permite identificar su causa. Search Console mide visibilidad y clics en Búsqueda, por lo que se usará para seleccionar la siguiente mejora editorial. Se retiró el plazo interno fijo de 14 días. Google no publica una cifra de visitas, artículos o días que garantice aprobación.
-- Mantener el cargador publicitario en siete guías (todas salvo la que incluye cotización) y la metaetiqueta de verificación en la portada. `ads.txt` público coincide con el identificador configurado. El estado del panel de AdSense y el mensaje de consentimiento requieren verificación en la cuenta.
+- Mantener el cargador publicitario en ocho guías (todas salvo la que incluye cotización) y la metaetiqueta de verificación en la portada. `ads.txt` público coincide con el identificador configurado. El estado del panel de AdSense y el mensaje de consentimiento requieren verificación en la cuenta.
 - No restaurar artículos retirados ni redirigirlos a páginas genéricas. No repetir solicitudes de indexación de VÉRIFICA, ya solicitada el 2026-10-22 según el usuario.
 - El usuario autorizó publicar el nuevo enfoque. Una nueva solicitud de AdSense sigue siendo una acción separada y requiere comprobar el sitio publicado y el estado de la cuenta.
 - La medición de rendimiento de Cloudflare está activa en la portada y la guía pública. El código fuente no agrega otro rastreador para las solicitudes de cotización. Para medir ventas, registrar cotizaciones recibidas y aceptadas.
@@ -53,7 +54,7 @@ Replantear el modelo de ingresos de TopiApps. Priorizar una primera venta direct
 - `sitemap.xml` — fecha de modificación de esas dos URLs.
 - `articles/cruzar-pedidos-y-pagos-en-excel.html` — guía y cotización iniciada por el lector mediante correo a `contacto@topiapps.com`.
 - `downloads/conciliar-pedidos-y-pagos.xlsx`, `downloads/pedidos-ejemplo.csv` y `downloads/pagos-ejemplo.csv` — plantilla que compara hasta 200 filas por hoja y ejemplo reproducible.
-- `pages/articles.html` — biblioteca de ocho guías con matriz de evidencia.
+- `pages/articles.html` — biblioteca de nueve guías con matriz de evidencia.
 - `articles/control-de-inventario-en-excel.html`, `downloads/control-inventario.xlsx` y `downloads/laboratorio-formulas-resuelto.xlsx` — trabajo del 2026-12-30.
 - `downloads/resultados-prueba-verifica-asistentes-2026-10-22.csv` — 39 comprobaciones históricas.
 - `downloads/registro-pruebas-herramientas-locales.csv` y `tests/main.test.js` — escenarios funcionales y comprobaciones estructurales.
@@ -63,7 +64,7 @@ Replantear el modelo de ingresos de TopiApps. Priorizar una primera venta direct
 
 ## Verificaciones
 
-- 2026-12-30: las dos plantillas nuevas se recalcularon en LibreOffice 25.8.7 (caso base, corregido, vacío, capacidad máxima, códigos repetidos y siete filas inválidas) con los resultados esperados. Pasaron las 16 pruebas del sitio y el sitemap. Seis páginas miden 390 px en móvil, sin desborde. No se probó en Excel de escritorio ni Google Sheets; las guías lo declaran.
+- 2026-12-30: flujo de caja se recalculó en LibreOffice con siete escenarios y saldos calculados aparte; las otras dos plantillas nuevas se recalcularon en LibreOffice 25.8.7 (caso base, corregido, vacío, capacidad máxima, códigos repetidos y siete filas inválidas) con los resultados esperados. Pasaron las 16 pruebas del sitio y el sitemap. Seis páginas miden 390 px en móvil, sin desborde. No se probó en Excel de escritorio ni Google Sheets; las guías lo declaran.
 - Se confirmó que la cotización usa el correo general ya publicado en Contacto. No se envió un mensaje de prueba. La demostración usa archivos ficticios.
 - La vista previa HTTP devolvió 200 para portada, guía, Excel y los dos CSV. El navegador no estuvo disponible para comprobar el diseño web visualmente. Pasaron las 16 pruebas del sitio, JavaScript, sitemap y `git diff --check`. Tidy no encontró errores y solo advirtió sobre los elementos vacíos del menú existentes.
 - Producción devolvió 200 para la portada, la guía, el sitemap y las tres descargas. Las descargas y el sitemap coincidieron byte a byte con `a3ad673`. El HTML de portada y guía coincide tras descontar la inserción de Cloudflare Web Analytics. Se verificó el destinatario y asunto de cotización y la ausencia del cargador de AdSense de la guía.
@@ -82,4 +83,4 @@ Replantear el modelo de ingresos de TopiApps. Priorizar una primera venta direct
 
 ## Próximo paso recomendado
 
-El usuario revisa las dos guías y abre ambas plantillas en Excel. Si confirma, hacer commit y publicar, y actualizar la nota “Aún no se ha probado en Excel”. Después, siguiente guía de Excel (propuesta: flujo de caja). No reenviar a AdSense hasta tener más guías de este tema indexadas y revisar el estado de la cuenta. La cotización de pedidos y pagos sigue disponible como ingreso independiente.
+El usuario revisa la guía de flujo de caja y abre las tres plantillas nuevas en Excel. Si confirma, publicar flujo de caja y actualizar la nota “Aún no se ha probado en Excel” de cada guía. Siguiente guía propuesta: cuentas por cobrar. En Search Console, solicitar una vez la indexación de las guías nuevas. No reenviar a AdSense hasta tener más guías de este tema indexadas y revisar el estado de la cuenta.
